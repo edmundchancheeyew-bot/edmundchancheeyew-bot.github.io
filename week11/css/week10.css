@@ -1,0 +1,1370 @@
+.promotion {
+    width: 100%;
+    display: flex;
+
+    background-color: black;
+    color: white;
+}
+
+.promotion-image {
+    flex: 1;
+    min-width: 0;
+
+    background-image: url("../image/cocktail.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.promotion-content {
+    flex: 1;
+    min-width: 0;
+
+    padding: 80px;
+
+    justify-content: center;
+}
+
+.promotion-small {
+    margin: 0 0 35px;
+
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.promotion-content h1 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 64px;
+    line-height: 1.15;
+
+    margin: 0 0 45px;
+}
+
+.promotion-description {
+    font-size: 16px;
+    line-height: 1.6;
+
+    margin: 0 0 25px;
+}
+
+.promotion-offer {
+    font-size: 15px;
+
+    margin: 0 0 40px;
+}
+
+.discover-button {
+    background-color: transparent;
+    color: white;
+
+    border: 1px solid #777;
+
+    padding: 12px 20px;
+
+    font-size: 11px;
+
+    cursor: pointer;
+}
+
+.seasonal {
+    background-color: white;
+    color: black;
+
+    padding: 80px 8% 100px;
+    text-align: center;
+}
+
+.seasonal-title {
+    max-width: 900px;
+    margin: 0 auto 60px;
+}
+
+.seasonal-title p {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    font-style: italic;
+
+    margin: 0 0 15px;
+}
+
+.seasonal-line {
+    width: 45px;
+
+    border-top: 1px solid #ddd;
+
+    margin: 0 auto 35px;
+}
+
+.seasonal-title h1 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 42px;
+
+    margin: 0 0 30px;
+}
+
+.seasonal-description {
+    font-family: Georgia, serif;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.seasonal-list {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    gap: 50px;
+}
+
+.seasonal-card {
+    flex: 1;
+    text-align: center;
+}
+
+.beef-image,
+.ribeye-image,
+.lychee-image {
+    width: 100%;
+    max-width: 260px;
+    height: 360px;
+
+    margin: 0 auto 25px;
+
+    background-size: cover;
+    background-position: center;
+
+}
+
+.beef-image {
+    background-image: url("../image/beef.png");
+}
+
+.ribeye-image {
+    background-image: url("../image/ribeye.png");
+}
+
+.lychee-image {
+    background-image: url("../image/lychee.png");
+}
+
+.seasonal-card h2 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 20px;
+
+    margin: 0 0 20px;
+}
+
+.seasonal-card p {
+    font-family: Georgia, serif;
+    font-size: 14px;
+
+    line-height: 1.5;
+
+    min-height: 45px;
+    margin: 0 0 20px;
+}
+
+.seasonal-card button {
+    width: 115px;
+    height: 32px;
+
+    background-color: white;
+    color: black;
+
+    border: 1px solid #bbb;
+
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.seasonal-card button {
+    color: black;
+}
+
+.romantic {
+    width: 100%;
+    min-height: 500px;
+
+    background-image: url("../image/romantic.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+}
+
+.romantic-content {
+    width: 100%;
+    max-width: 700px;
+
+    text-align: center;
+}
+
+.romantic-small {
+    font-size: 12px;
+    margin: 0 0 15px;
+}
+
+.romantic-content h1 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 30px;
+    margin: 0 0 25px;
+}
+
+.romantic-description {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0 auto;
+}
+
+.romantic-special {
+    width: 100%;
+    background-color: white;
+    padding: 50px 0;
+}
+
+.romantic-gallery {
+    position: relative;
+
+    width: 100%;
+    max-width: 1200px;
+    height: 1000px;
+
+    margin: 0 auto;
+}
+
+.dessert-one {
+    position: relative;
+
+    top: 0;
+    left: 200px;
+
+    width: 500px;
+    height: 600px;
+
+    background-image: url("../image/dessert-one.png");
+    background-size: cover;
+    background-position: center;
+
+    z-index: 3;
+    
+}
+
+.text-one {
+    position: absolute;
+
+    top: 220px;
+    right: 0px;
+
+    margin: 0;
+
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 20px;
+}
+
+.text-two {
+    position: absolute;
+
+    top: 650px;
+    left: 350px;
+
+    margin: 0;
+
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 20px;
+}
+
+.dessert-two {
+    position: absolute;
+
+    top: 390px;
+    right: 200px;
+
+    width: 380px;
+    height: 450px;
+
+    background-image: url("../image/dessert-two.png");
+    background-size: cover;
+    background-position: center;
+
+}
+
+.drink-image {
+    position: absolute;
+
+    top: 780px;
+    left: 380px;
+
+    width: 320px;
+    height: 400px;
+
+    background-image: url("../image/drink.png");
+    background-size: cover;
+    background-position: center;
+    
+}
+
+.text-three {
+    position: absolute;
+
+    top: 960px;
+    right: 0;
+
+    margin: 0;
+
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 20px;
+}
+
+.reserve {
+    text-align: center;
+    margin-top: 250px;
+}
+
+.reserve-line {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 15px;
+}
+
+.reserve-line p {
+    font-size: 10px;
+}
+
+.reserve-line div {
+    width: 20px;
+    border-top: 1px solid #aaa;
+}
+
+.reserve button {
+    width: 120px;
+    height: 32px;
+
+    margin-top: 10px;
+
+    background-color: white;
+    color: black;
+
+    border: 1px solid #bbb;
+
+    font-size: 10px;
+
+    cursor: pointer;
+}
+
+.membership {
+    width: 100%;
+    min-height: 500px;
+
+    background-image: url("../image/membership.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+}
+
+.membership-content {
+    width: 80%;
+    max-width: 1000px;
+
+    text-align: center;
+}
+
+.membership-content h1 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 55px;
+    font-weight: 700;
+
+    margin: 0 0 35px;
+}
+
+.membership-content p {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 1.7;
+
+    margin: 0;
+}
+
+.membership-plans {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+    padding: 50px 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+
+    gap: 80px;
+
+    background-color: white;
+}
+
+.membership-card {
+    width: 330px;
+    height: 470px;
+
+    padding: 35px 40px;
+
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+
+    background-size: cover;
+    background-position: center;
+}
+
+.classic-card {
+    background-image: url("../image/classic.jpg");
+}
+
+.prestige-card {
+    background-image: url("../image/prestige.jpg");
+}
+
+.elite-card {
+    background-image: url("../image/elite.jpg");
+}
+
+.membership-name {
+    text-align: center;
+
+    font-size: 13px;
+
+    margin: 0 0 35px;
+}
+
+.membership-card h2 {
+    font-family: "Bebas Neue", sans-serif;
+
+    font-size: 28px;
+    font-weight: 400;
+
+    text-align: center;
+
+    margin: 0 0 35px;
+}
+
+.membership-benefits {
+    flex: 1;
+}
+
+.membership-benefits p {
+    font-family: Georgia, serif;
+
+    font-size: 16px;
+    line-height: 1.5;
+
+    margin: 0 0 20px;
+}
+
+.membership-card button {
+    width: 170px;
+    height: 38px;
+
+    margin: 0 auto;
+
+    background-color: transparent;
+    color: white;
+
+    border: 1px solid #999;
+
+    font-size: 12px;
+
+    cursor: pointer;
+}
+
+.membership-card button:hover {
+    background-color: white;
+    color: black;
+}
+
+@media (max-width: 1024px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .header {
+        width: 100%;
+        padding: 15px 35px;
+
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        margin: 0;
+    }
+
+    .logo img {
+        width: 35px;
+        height: auto;
+    }
+
+    .logo h2 {
+        font-size: 22px;
+        margin: 0;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+        cursor: pointer;
+    }
+
+    .mobile-menu {
+        display: none;
+
+        position: absolute;
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+
+        background-color: #000000;
+
+        padding: 25px;
+
+        flex-direction: column;
+        align-items: center;
+
+        gap: 20px;
+
+        z-index: 100;
+    }
+
+    .mobile-menu.show {
+        display: flex;
+    }
+
+    .mobile-menu a {
+        color: white;
+        text-decoration: none;
+
+        font-family: Arial, sans-serif;
+        font-size: 15px;
+    }
+
+    .mobile-menu a:hover {
+        color: #c9a760;
+    }
+
+    .promotion {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        
+    }
+
+    .promotion-image {
+        width: 100%;
+        height: 700px;
+
+        position: absolute;
+        top: 50px;
+
+
+        background-size: cover;
+        background-position: center;
+    }
+
+    .promotion-content {
+        width: 100%;
+
+        padding: 55px 15% 70px;
+
+        position: relative;
+        margin-top: 500px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+
+        background-color: black;
+    }
+
+    .promotion-content h1 {
+        font-size: 48px;
+        margin-bottom: 25px;
+    }
+
+    .promotion-description {
+        font-size: 13px;
+    }
+
+    .seasonal {
+        padding: 70px 15%;
+    }
+
+    .seasonal-title {
+        margin-bottom: 50px;
+    }
+
+    .seasonal-title > p {
+        font-size: 28px;
+    }
+
+    .seasonal-title h1 {
+        font-size: 32px;
+    }
+
+    .seasonal-description {
+        font-size: 11px;
+    }
+
+    .seasonal-list {
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        gap: 65px;
+    }
+
+    .seasonal-card {
+        width: 100%;
+    }
+
+    .beef-image,
+    .ribeye-image,
+    .lychee-image {
+        width: 220px;
+        height: 300px;
+
+        margin: 0 auto 25px;
+
+        border-radius: 50%;
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .seasonal-card h2 {
+        font-size: 17px;
+    }
+
+    .seasonal-card p {
+        font-size: 10px;
+        min-height: auto;
+    }
+
+
+    .romantic {
+        width: 100%;
+        min-height: 300px;
+
+        background-size: cover;
+        background-position: center;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .romantic-content {
+        width: 80%;
+        text-align: center;
+    }
+
+    .romantic-content h1 {
+        font-size: 35px;
+        margin-bottom: 15px;
+    }
+
+    .romantic-description {
+        font-size: 10px;
+    }
+
+    .romantic-special {
+        width: 100%;
+        padding: 50px 0;
+    }
+
+    .romantic-gallery {
+        position: relative;
+
+        width: 70%;
+        max-width: 600px;
+        height: auto;
+
+        margin: 0 auto;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        gap: 30px;
+    }
+
+    .dessert-one,
+    .dessert-two,
+    .drink-image {
+        position: relative;
+
+        top: auto;
+        left: auto;
+        right: auto;
+
+        z-index: auto;
+    }
+
+    .dessert-one {
+        width: 100%;
+        height: 430px;
+    }
+
+    .dessert-two {
+        width: 75%;
+        height: 350px;
+
+        align-self: flex-end;
+    }
+
+    .drink-image {
+        width: 65%;
+        height: 320px;
+
+        align-self: flex-start;
+        margin-left: 20%;
+    }
+
+    .text-one,
+    .text-two,
+    .text-three {
+        position: relative;
+
+        top: auto;
+        left: auto;
+        right: auto;
+
+        margin: 0;
+
+        font-size: 11px;
+    }
+
+    .text-one {
+        align-self: flex-end;
+    }
+
+    .text-two {
+        align-self: flex-start;
+        margin-left: 25%;
+    }
+
+    .text-three {
+        align-self: flex-end;
+    }
+
+    .reserve {
+        position: relative;
+
+        bottom: auto;
+        left: auto;
+
+        transform: none;
+
+        width: 100%;
+
+        margin-top: 20px;
+
+        text-align: center;
+    }
+
+    .membership {
+        width: 100%;
+        min-height: 300px;
+
+        background-size: cover;
+        background-position: center;
+    }
+
+    .membership-content {
+        width: 75%;
+    }
+
+    .membership-content h1 {
+        font-size: 38px;
+        margin-bottom: 20px;
+    }
+
+    .membership-content p {
+        font-size: 11px;
+        line-height: 1.6;
+    }
+
+    .membership-plans {
+        width: 100%;
+
+        padding: 45px 12%;
+
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        align-items: stretch;
+
+        gap: 30px;
+    }
+
+    .membership-card {
+        width: calc(50% - 15px);
+        height: 400px;
+
+        padding: 25px;
+
+        flex: 0 0 calc(50% - 15px);
+
+        background-size: cover;
+        background-position: center;
+    }
+
+    .membership-name {
+        font-size: 9px;
+        margin-bottom: 25px;
+    }
+
+    .membership-card h2 {
+        font-size: 20px;
+        margin-bottom: 25px;
+    }
+
+    .membership-benefits p {
+        font-size: 11px;
+        margin-bottom: 15px;
+    }
+
+    .membership-card button {
+        width: 80%;
+        height: 32px;
+
+        font-size: 9px;
+    }
+
+
+    .bottom {
+        width: 100%;
+
+        background-size: cover;
+        background-position: center;
+    }
+
+    .bottom-content {
+        padding: 50px 30px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        text-align: center;
+    }
+
+    .bottom-logo img {
+        width: 35px;
+    }
+
+    .bottom-logo h2 {
+        font-size: 20px;
+    }
+
+    .bottom-content p {
+        max-width: 450px;
+
+        font-size: 10px;
+        line-height: 1.6;
+    }
+
+    .social-icons {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .social-icons img {
+        width: 25px;
+        height: 25px;
+    }
+}
+
+@media (max-width: 640px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .header {
+        width: 100%;
+        padding: 12px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        margin: 0;
+    }
+
+    .logo img {
+        width: 30px;
+        height: auto;
+    }
+
+    .logo h2 {
+        font-size: 18px;
+        margin: 0;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+        margin: 0;
+    }
+
+    .hamburger img {
+        width: 20px;
+        height: auto;
+        display: block;
+    }
+
+    .promotion {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .promotion-image {
+        position: relative;
+        top: auto;
+
+        width: 100%;
+        height: 370px;
+
+        flex: none;
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .promotion-content {
+        position: relative;
+
+        width: 100%;
+        margin-top: 0;
+
+        padding: 45px 12% 55px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .promotion-small {
+        font-size: 9px;
+        margin-bottom: 20px;
+    }
+
+    .promotion-content h1 {
+        font-size: 38px;
+        line-height: 1.1;
+        margin-bottom: 25px;
+    }
+
+    .promotion-description {
+        font-size: 11px;
+        line-height: 1.6;
+    }
+
+    .promotion-offer {
+        font-size: 11px;
+        margin-bottom: 25px;
+    }
+
+    .seasonal {
+        width: 100%;
+        padding: 55px 25px 70px;
+    }
+
+    .seasonal-title {
+        width: 100%;
+        margin-bottom: 45px;
+    }
+
+    .seasonal-title p {
+        font-size: 24px;
+    }
+
+    .seasonal-title h1 {
+        font-size: 28px;
+    }
+
+    .seasonal-description {
+        max-width: 400px;
+        margin: auto;
+
+        font-size: 10px;
+        line-height: 1.6;
+    }
+
+    .seasonal-list {
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        gap: 55px;
+    }
+
+    .seasonal-card {
+        width: 100%;
+    }
+
+    .beef-image,
+    .ribeye-image,
+    .lychee-image {
+        width: 190px;
+        height: 270px;
+
+        margin: 0 auto 20px;
+
+        border-radius: 50%;
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .seasonal-card h2 {
+        font-size: 16px;
+    }
+
+    .seasonal-card p {
+        min-height: 0;
+
+        font-size: 9px;
+        line-height: 1.5;
+    }
+
+    .romantic {
+        width: 100%;
+        min-height: 260px;
+
+        background-size: cover;
+        background-position: center;
+    }
+
+    .romantic-content {
+        width: 85%;
+        max-width: 450px;
+    }
+
+    .romantic-small {
+        font-size: 8px;
+    }
+
+    .romantic-content h1 {
+        font-size: 28px;
+        margin-bottom: 15px;
+    }
+
+    .romantic-description {
+        font-size: 9px;
+        line-height: 1.6;
+    }
+
+    .romantic-special {
+        width: 100%;
+        padding: 45px 0 60px;
+    }
+
+    .romantic-gallery {
+        position: relative;
+
+        width: 85%;
+        max-width: 500px;
+        height: auto;
+
+        margin: 0 auto;
+
+        display: flex;
+        flex-direction: column;
+
+        gap: 20px;
+    }
+
+    .dessert-one {
+        position: relative;
+
+        top: auto;
+        left: auto;
+        right: auto;
+
+        width: 85%;
+        height: 330px;
+
+        align-self: flex-start;
+
+        margin: 0;
+
+        z-index: 3;
+    }
+
+    .text-one {
+        position: relative;
+
+        top: auto;
+        left: auto;
+        right: auto;
+
+        align-self: flex-end;
+
+        margin: 0;
+
+        font-size: 10px;
+    }
+
+    .text-two {
+        position: relative;
+
+        top: auto;
+        left: auto;
+        right: auto;
+
+        align-self: flex-start;
+
+        margin: 5px 0 5px 15%;
+
+        font-size: 10px;
+    }
+
+    .dessert-two {
+        position: relative;
+
+        top: auto;
+        left: auto;
+        right: auto;
+
+        width: 70%;
+        height: 300px;
+
+        align-self: flex-end;
+
+        margin: 0;
+
+        z-index: 2;
+    }
+
+    .drink-image {
+        position: relative;
+
+        top: auto;
+        left: auto;
+        right: auto;
+
+        width: 62%;
+        height: 280px;
+
+        align-self: flex-start;
+
+        margin: 0 0 0 15%;
+
+        z-index: 1;
+    }
+
+    .text-three {
+        position: relative;
+
+        top: auto;
+        left: auto;
+        right: auto;
+
+        align-self: flex-end;
+
+        margin: 0;
+
+        font-size: 10px;
+    }
+
+    .reserve {
+        position: relative;
+
+        left: auto;
+        bottom: auto;
+
+        transform: none;
+
+        width: 100%;
+
+        margin-top: 25px;
+
+        text-align: center;
+    }
+
+    .reserve-line {
+        gap: 8px;
+    }
+
+    .reserve-line p {
+        font-size: 7px;
+    }
+
+    .reserve-line div {
+        width: 15px;
+    }
+
+    .reserve button {
+        width: 100px;
+        height: 28px;
+
+        font-size: 8px;
+    }
+
+    .membership {
+        width: 100%;
+        min-height: 260px;
+
+        background-size: cover;
+        background-position: center;
+    }
+
+    .membership-content {
+        width: 85%;
+        max-width: 450px;
+    }
+
+    .membership-content h1 {
+        font-size: 30px;
+        margin-bottom: 15px;
+    }
+
+    .membership-content p {
+        font-size: 9px;
+        line-height: 1.6;
+    }
+
+    .membership-plans {
+        width: 100%;
+        max-width: 100%;
+
+        padding: 45px 15%;
+
+        display: flex;
+        flex-direction: column;
+        flex-wrap: nowrap;
+        align-items: center;
+
+        gap: 25px;
+    }
+
+    .membership-card {
+        width: 100%;
+        max-width: 330px;
+
+        height: 400px;
+
+        flex: none;
+
+        padding: 25px;
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .membership-name {
+        font-size: 9px;
+        margin-bottom: 20px;
+    }
+
+    .membership-card h2 {
+        font-size: 20px;
+        margin-bottom: 22px;
+    }
+
+    .membership-benefits p {
+        font-size: 10px;
+        margin-bottom: 13px;
+    }
+
+    .membership-card button {
+        width: 80%;
+        height: 30px;
+
+        font-size: 8px;
+    }
+
+    .bottom {
+        width: 100%;
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .bottom-content {
+        padding: 45px 20px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        text-align: center;
+    }
+
+    .bottom-logo img {
+        width: 30px;
+    }
+
+    .bottom-logo h2 {
+        font-size: 18px;
+    }
+
+    .bottom-content p {
+        max-width: 320px;
+
+        font-size: 8px;
+        line-height: 1.6;
+    }
+
+    .bottom-content p br {
+        display: none;
+    }
+
+    .social-icons {
+        display: flex;
+        justify-content: center;
+
+        gap: 8px;
+    }
+
+    .social-icons img {
+        width: 22px;
+        height: 22px;
+    }
+}
