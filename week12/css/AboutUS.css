@@ -1,0 +1,298 @@
+.header {
+    position: absolute;
+    
+}
+
+.AboutUs {
+    position: relative;
+    
+    width: 100%;
+    display: flex;
+    min-height: 80vh;
+
+    background-color: black;
+    color: white;
+}
+
+.AboutUs-image {
+    width: 60%;
+    min-height: 80vh;
+
+    background-image: url("../image/AboutUs.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.AboutUs-content {
+    width: 40%;
+    
+    padding: 120px 55px 60px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.AboutUs-small {
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 20px;
+}
+
+.AboutUs-small div {
+    
+    width: 80px;
+
+    border-top: 1px solid #777;
+}
+
+.AboutUs-small p {
+
+    margin: 0;
+
+    font-family: "Work Sans", sans-serif;
+
+    font-size: 11px;
+
+    letter-spacing: 2px;
+}
+
+.AboutUs-content h1 {
+    font-family: "Bebas Neue", sans-serif;
+
+    font-size: 60px;
+    font-weight: 400;
+
+    margin: 20px 0 35px;
+}
+
+.AboutUs-description {
+    max-width: 430px;
+    margin: 0;
+
+    font-family: "Lora", serif;
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+.philosophy {
+    width: 100%;
+
+    background-color: white;
+    color: black;
+
+    padding-top: 50px;
+}
+
+.philosophy h1 {
+    font-family: "Bebas Neue", sans-serif;
+
+    font-size: 55px;
+    font-weight: 400;
+
+    text-align: center;
+
+    margin: 0 0 45px;
+}
+
+.philosophy-images {
+    display: flex;
+
+    gap: 5px;
+}
+
+.philosophy-image1,
+.philosophy-image2 {
+    flex: 1;
+    height: 700px;
+
+    background-size: cover;
+    background-position: center;
+}
+
+.philosophy-image1 {
+    background-image: url("../image/philosophy1.png");
+}
+
+.philosophy-image2 {
+    background-image: url("../image/philosophy2.png");
+}
+
+.philosophy-description {
+    font-family: "Lora", serif;
+
+    width: 100%;
+
+    padding: 30px 10% 45px;
+
+    text-align: center;
+}
+
+.philosophy-description p {
+    max-width: 800px;
+
+    margin: 0 auto;
+
+    font-family: "Lora", serif;
+
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.commitment {
+    width: 100%;
+    min-height: 510px;
+
+    display: flex;
+
+    background-color: black;
+    color: white;
+}
+
+.commitment-content {
+    width: 36%;
+    min-height: 510px;
+
+    padding: 70px 50px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.commitment-content h1 {
+    font-family: "Bebas Neue", sans-serif;
+
+    font-size: 45px;
+    font-weight: 400;
+
+    margin: 0 0 35px;
+}
+
+.commitment-content p {
+    font-family: "Lora", serif;
+
+    font-size: 14px;
+    line-height: 1.65;
+
+    margin: 0;
+}
+
+.commitment-image1 {
+    width: 36%;
+    min-height: 510px;
+
+    background-image: url("../image/commitment1.jpeg");
+
+    background-size: cover;
+    background-position: center;
+
+}
+
+.commitment-image2 {
+    width: 28%;
+    min-height: 510px;
+
+    background-image: url("../image/commitment2.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    
+}
+
+.achievements {
+    width: 100%;
+    min-height: 680px;
+
+    background-image: url("../image/achievement-background.jpeg");
+
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+
+    padding: 80px 8%;
+}
+
+.achievements-title {
+    width: 100%;
+    max-width: 900px;
+
+    margin: 0 auto 40px;
+
+    text-align: center;
+}
+
+.achievements-title h1 {
+    font-family: "Bebas Neue", sans-serif;
+
+    font-size: 45px;
+    font-weight: 400;
+
+    margin: 0 0 35px;
+}
+
+.achievements-title p {
+    font-family: "Lora", serif;
+
+    font-size: 14px;
+    line-height: 1.6;
+
+    margin: 0;
+}
+
+.achievement-list {
+    width: 100%;
+    max-width: 950px;
+
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    gap: 80px;
+}
+
+.achievement-item {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+}
+
+.achievement-item h2 {
+    font-family: "Bebas Neue", sans-serif;
+
+    font-size: 35px;
+    font-weight: 400;
+
+    margin: 0 0 15px;
+}
+
+.achievement-line {
+    width: 35px;
+
+    border-top: 1px solid #777;
+
+    margin-bottom: 35px;
+}
+
+.achievement-item img {
+    width: 180px;
+    height: 210px;
+
+    object-fit: contain;
+}
